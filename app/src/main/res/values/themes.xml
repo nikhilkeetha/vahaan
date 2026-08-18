@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Vahaan" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#8A8A8A</item>
+    </style>
+
+    <style name="Theme.Vahaan" parent="Base.Theme.Vahaan" />
+</resources>
